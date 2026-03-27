@@ -1,0 +1,1 @@
+mvn clean -Djavacpp.platform.custom -Djavacpp.platform.linux-arm64 compile package
